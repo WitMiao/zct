@@ -1,0 +1,23 @@
+{
+  "name": "zct",
+  "version": "1.0.0",
+  "description": "ZCT - A placeholder package to reserve the npm name",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "zct",
+    "placeholder"
+  ],
+  "author": "miaoda",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miaoda/zct.git"
+  },
+  "bugs": {
+    "url": "https://github.com/miaoda/zct/issues"
+  },
+  "homepage": "https://github.com/miaoda/zct#readme"
+}
